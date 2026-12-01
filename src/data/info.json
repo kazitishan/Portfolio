@@ -66,7 +66,7 @@
             "img": "/logos/stevens.png",
             "title": "Undergraduate Research Office Assistant",
             "subtitle": "Stevens Institute of Technology",
-            "time_frame": "Feb 2025 - Current",
+            "time_frame": "Feb 2025 - Nov 2026",
             "bullets": [
                 "Developed an automated internship management tool using Playwright and Node.js to synchronize website listings with Excel deadlines, utilizing session persistence to handle Okta MFA. This reduced manual tasks by 2 hours per week.",
                 "Developing a web application, using Next.js and Supabase, that will find tailored research opportunities for students",
