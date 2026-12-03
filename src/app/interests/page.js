@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function Interests() {
   return (
-    <main className="container flex flex-col max-w-full">
+    <main>
 
     </main>
   );

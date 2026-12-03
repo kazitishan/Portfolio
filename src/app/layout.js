@@ -19,9 +19,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable}`}>
-      <body className="antialiased">
+      <body className="antialiased min-h-screen flex flex-col">
         <NavBar/>
-        <div className="max-w-4xl mx-auto">
+        <div className="w-full max-w-3xl mx-auto px-6 py-10 flex-1">
           {children}
         </div>
         <Footer/>

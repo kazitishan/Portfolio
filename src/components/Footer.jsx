@@ -10,15 +10,14 @@ function Footer() {
     ];
 
     return (
-        <footer className="p-6 mt-auto">
-            <div className="pt-6 border-t border-gray-700 text-center text-gray-400 text-sm flex">
-                <p className="mr-auto">© {new Date().getFullYear()} {profile.name}</p>
+        <footer className="border-t border-neutral-800">
+            <div className="max-w-3xl mx-auto px-6 py-6 flex items-center justify-between text-sm text-neutral-500">
+                <p>© {new Date().getFullYear()} {profile.name}</p>
 
-                { /* Socials */ }
-                <div className="flex space-x-4 justify-center ml-auto">
+                <div className="flex gap-4">
                     {socials.map((social) => (
-                        <a key={social.name} href={social.href} target="_blank" rel="noopener noreferrer">
-                            <img src={social.icon} alt={social.name} className="h-6 w-6" />
+                        <a key={social.name} href={social.href} target="_blank" rel="noopener noreferrer" className="opacity-60 hover:opacity-100 transition">
+                            <img src={social.icon} alt={social.name} className="h-5 w-5" />
                         </a>
                     ))}
                 </div>

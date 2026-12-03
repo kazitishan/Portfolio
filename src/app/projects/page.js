@@ -3,7 +3,6 @@ import info from "@/data/info.json";
 
 const { projects } = info;
 
-
 export const metadata = {
   title: `Projects | ${info.profile.name}`,
   description: "Full-stack web apps, APIs, and systems work built with Next.js, Playwright, and more.",
@@ -12,13 +11,13 @@ export const metadata = {
 
 export default function Projects() {
   return (
-    <main className="container flex flex-col max-w-full">
-      <div className="flex justify-center">
-        <div className="grid grid-cols-1 md:grid-cols-2 max-w-4xl">
-          {[...projects].reverse().map((project, i) => (
-            <ProjectCard data={project} key={i} />
-          ))}
-        </div>
+    <main>
+      <h1 className="mb-8 text-2xl font-semibold">Projects</h1>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-12">
+        {[...projects].reverse().map((project, i) => (
+          <ProjectCard data={project} key={i} />
+        ))}
       </div>
     </main>
   );

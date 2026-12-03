@@ -1,13 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #242424;
+  --background: #0f0f0f;
   --foreground: #ededed;
-  --card: #2f2f2f;
+  --card: #1a1a1a;
   --card-foreground: #ededed;
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
   color-scheme: dark;
 }
 

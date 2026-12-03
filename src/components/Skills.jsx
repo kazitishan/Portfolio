@@ -4,23 +4,25 @@ const { skills } = info;
 
 function Skills() {
     return (
-        <div className="text-card-foreground shadow m-4">
-            <div className="mb-2 flex justify-center font-semibold">Skills</div>
+        <section>
+            <h2 className="mb-4 text-sm font-medium text-neutral-500">Skills</h2>
 
-            {skills.map(({ category, items }) => (
-                <div key={category} className="mb-3 rounded-xl border p-4 text-left bg-card">
-                    <h3 className="font-bold">{category}</h3>
+            <div className="space-y-5">
+                {skills.map(({ category, items }) => (
+                    <div key={category}>
+                        <h3 className="text-sm font-medium">{category}</h3>
 
-                    <div className="mt-2 flex flex-wrap gap-2">
-                        {items.map((item) => (
-                            <span key={item} className="rounded-lg bg-gray-700 px-2 py-1 text-xs font-semibold">
-                                {item}
-                            </span>
-                        ))}
+                        <div className="mt-2 flex flex-wrap gap-2">
+                            {items.map((item) => (
+                                <span key={item} className="rounded-md border border-neutral-800 px-2 py-0.5 text-sm text-neutral-300">
+                                    {item}
+                                </span>
+                            ))}
+                        </div>
                     </div>
-                </div>
-            ))}
-        </div>
+                ))}
+            </div>
+        </section>
     );
 }
 

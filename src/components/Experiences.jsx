@@ -3,14 +3,17 @@ import info from "@/data/info.json";
 
 const { experiences } = info;
 
-
-function Experiences(){
+function Experiences() {
     return (
-        <div className="text-card-foreground shadow m-4">
-            {[...experiences].reverse().map((experience,i) => (
-                    <AboutSection data={experience} key={i}/>
-            ))}
-        </div>
+        <section>
+            <h2 className="mb-2 text-sm font-medium text-neutral-500">Experience</h2>
+
+            <div className="divide-y divide-neutral-800">
+                {[...experiences].reverse().map((experience, i) => (
+                    <AboutSection data={experience} key={i} />
+                ))}
+            </div>
+        </section>
     );
 }
 

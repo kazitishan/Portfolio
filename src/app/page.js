@@ -1,6 +1,7 @@
 import Profile from "@/components/Profile";
+import Experiences from "@/components/Experiences";
+import Education from "@/components/Education";
 import Skills from "@/components/Skills";
-import ExperienceAndEducation from "@/components/ExperienceAndEducation";
 
 export const metadata = {
   alternates: { canonical: "/" },
@@ -8,9 +9,10 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="w-full">
+    <main className="flex flex-col gap-14">
       <Profile/>
-      <ExperienceAndEducation/>
+      <Experiences/>
+      <Education/>
       <Skills/>
     </main>
   );
