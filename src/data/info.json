@@ -161,126 +161,193 @@
         "sports": [],
         "shows-in-progress": [
             {
-                "img": "/interests/shows/dexter-resurrection.png",
+                "img": "/interests/shows/dexter-resurrection.jpg",
                 "title": "Dexter: Resurrection",
                 "description": "Watching every new episode as it releases. I feel like the show is dragging on though and there are just too many serial killers that they randomly introduce. Still enjoy it though."
             },
             {
-                "img": "/interests/shows/sopranos.png",
+                "img": "/interests/shows/sopranos.jpg",
                 "title": "Sopranos",
                 "description": "Will start watching soon."
             }
         ],
         "shows-finished": [
             {
-                "img": "/interests/shows/13.png",
+                "img": "/interests/shows/13.jpg",
                 "title": "13 Reasons Why",
                 "description": "Should've just been one season. I watched this a long time ago and it just felt like it dragged on."
             },
             {
-                "img": "/interests/shows/eotfw.png",
+                "img": "/interests/shows/eotfw.jpg",
                 "title": "The End of the F***ing World",
                 "description": "Funny and short show."
             },
             {
-                "img": "/interests/shows/money-heist.png",
+                "img": "/interests/shows/money-heist.jpg",
                 "title": "Money Heist",
                 "description": "Bella Ciao"
             },
             {
-                "img": "/interests/shows/death-note.png",
+                "img": "/interests/shows/death-note.jpg",
                 "title": "Death Note",
                 "description": "My first ever anime and I really enjoyed it."
             },
             {
-                "img": "/interests/shows/b99.png",
+                "img": "/interests/shows/b99.jpg",
                 "title": "Brooklyn Nine-Nine",
                 "description": "Absolutely love the halloween heist episodes."
             },
             {
-                "img": "/interests/shows/family-guy.png",
+                "img": "/interests/shows/family-guy.jpg",
                 "title": "Family Guy",
                 "description": "Yes, I watched all of Family Guy."
             },
             {
-                "img": "/interests/shows/brba.png",
+                "img": "/interests/shows/brba.jpg",
                 "title": "Breaking Bad",
                 "description": "Changed my life."
             },
             {
-                "img": "/interests/shows/bcs.png",
+                "img": "/interests/shows/bcs.jpg",
                 "title": "Better Call Saul",
                 "description": "Wish I had a time machine to watch it again."
             },
             {
-                "img": "/interests/shows/you.png",
+                "img": "/interests/shows/you.jpg",
                 "title": "You",
                 "description": "Fun show to watch but I do have many criticisms."
             },
             {
-                "img": "/interests/shows/dexter.png",
+                "img": "/interests/shows/dexter.jpg",
                 "title": "Dexter",
                 "description": "Such a fun show to watch."
             },
             {
-                "img": "/interests/shows/dexter-nb.png",
+                "img": "/interests/shows/dexter-nb.jpg",
                 "title": "Dexter: New Blood",
                 "description": "Ending felt really rushed."
             },
             {
-                "img": "/interests/shows/dexter-os.png",
+                "img": "/interests/shows/dexter-os.jpg",
                 "title": "Dexter: Original Sin",
                 "description": "So much lore building here."
             }
         ],
         "shows-to-watch": [
             {
-                "img": "/interests/shows/aot.png",
+                "img": "/interests/shows/aot.jpg",
                 "title": "Attack on Titan"
             },
             {
-                "img": "/interests/shows/six-feet-under.png",
+                "img": "/interests/shows/six-feet-under.jpg",
                 "title": "Six Feet Under"
             },
             {
-                "img": "/interests/shows/mr-robot.png",
+                "img": "/interests/shows/mr-robot.jpg",
                 "title": "Mr. Robot"
             },
             {
-                "img": "/interests/shows/succession.png",
+                "img": "/interests/shows/succession.jpg",
                 "title": "Succession"
             },
             {
-                "img": "/interests/shows/the-wire.png",
+                "img": "/interests/shows/the-wire.jpg",
                 "title": "The Wire"
             },
             {
-                "img": "/interests/shows/got.png",
+                "img": "/interests/shows/got.jpg",
                 "title": "Game of Thrones"
             },
             {
-                "img": "/interests/shows/mad-men.png",
+                "img": "/interests/shows/mad-men.jpg",
                 "title": "Mad Men"
             },
             {
-                "img": "/interests/shows/hannibal.png",
+                "img": "/interests/shows/hannibal.jpg",
                 "title": "Hannibal"
             },
             {
-                "img": "/interests/shows/bojack.png",
+                "img": "/interests/shows/bojack.jpg",
                 "title": "BoJack Horseman"
             },
             {
-                "img": "/interests/shows/pluribus.png",
+                "img": "/interests/shows/pluribus.jpg",
                 "title": "Pluribus"
             },
             {
-                "img": "/interests/shows/severance.png",
+                "img": "/interests/shows/severance.jpg",
                 "title": "Severance"
             }
         ],
         "movies": [],
         "books": [],
-        "games": []
+        "games-in-progress": [
+            {
+                "img": "/interests/games/gta6.jpg",
+                "title": "Grand Theft Auto VI"
+            }
+        ],
+        "games": [
+            {
+                "img": "/interests/games/fc26.jpg",
+                "title": "EA Sports FC 26"
+            },
+            {
+                "img": "/interests/games/fifa23.jpg",
+                "title": "FIFA 23"
+            },
+            {
+                "img": "/interests/games/fifa22.jpg",
+                "title": "FIFA 22"
+            },
+            {
+                "img": "/interests/games/fifa21.jpg",
+                "title": "FIFA 21"
+            },
+            {
+                "img": "/interests/games/fifa20.jpg",
+                "title": "FIFA 20"
+            },
+            {
+                "img": "/interests/games/rdr2.jpg",
+                "title": "Red Dead Redemption 2"
+            },
+            {
+                "img": "/interests/games/fifa19.jpg",
+                "title": "FIFA 19"
+            },
+            {
+                "img": "/interests/games/fifa18.jpg",
+                "title": "FIFA 18"
+            },
+            {
+                "img": "/interests/games/fifa17.jpg",
+                "title": "FIFA 17"
+            },
+            {
+                "img": "/interests/games/gta5.jpg",
+                "title": "Grand Theft Auto V"
+            },
+            {
+                "img": "/interests/games/minecraft.jpg",
+                "title": "Minecraft"
+            },
+            {
+                "img": "/interests/games/rdr1-dlc.jpg",
+                "title": "Red Dead Redemption: Undead Nightmare"
+            },
+            {
+                "img": "/interests/games/rdr1.jpg",
+                "title": "Red Dead Redemption"
+            },
+            {
+                "img": "/interests/games/gta4.jpg",
+                "title": "Grand Theft Auto IV"
+            },
+            {
+                "img": "/interests/games/gtasa.jpg",
+                "title": "Grand Theft Auto: San Andreas"
+            }
+        ]
     }
 }
