@@ -8,8 +8,10 @@ const { pages, links } = info;
 const withSlash = (href) => (href.endsWith("/") ? href : `${href}/`);
 
 export default function sitemap() {
-  return pages.map((page) => ({
-    url: new URL(withSlash(page.href), links.site).toString(),
-    lastModified: new Date(),
-  }));
+  return pages
+    .flatMap((page) => [page, ...(page.subpages ?? [])])
+    .map((page) => ({
+      url: new URL(withSlash(page.href), links.site).toString(),
+      lastModified: new Date(),
+    }));
 }

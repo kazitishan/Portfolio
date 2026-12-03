@@ -15,7 +15,12 @@
     "pages": [
         { "name": "Home", "href": "/" },
         { "name": "Projects", "href": "/projects" },
-        { "name": "Resume", "href": "/resume" }
+        { "name": "Resume", "href": "/resume" },
+        { "name": "Interests", "href": "/interests", "subpages": [
+            { "name": "Shows", "href": "/interests/shows" },
+            { "name": "Games", "href": "/interests/games" },
+            { "name": "Soccer", "href": "/interests/soccer" }
+        ] }
     ],
     "skills": [
         {
@@ -151,5 +156,131 @@
             "technologies": ["Electron.js", "Vite", "Node.js"],
             "source": "https://github.com/kazitishan/tv"
         }
-    ]
+    ],
+    "interests": {
+        "sports": [],
+        "shows-in-progress": [
+            {
+                "img": "/interests/shows/dexter-resurrection.png",
+                "title": "Dexter: Resurrection",
+                "description": "Watching every new episode as it releases. I feel like the show is dragging on though and there are just too many serial killers that they randomly introduce. Still enjoy it though."
+            },
+            {
+                "img": "/interests/shows/sopranos.png",
+                "title": "Sopranos",
+                "description": "Will start watching soon."
+            }
+        ],
+        "shows-finished": [
+            {
+                "img": "/interests/shows/13.png",
+                "title": "13 Reasons Why",
+                "description": "Should've just been one season. I watched this a long time ago and it just felt like it dragged on."
+            },
+            {
+                "img": "/interests/shows/eotfw.png",
+                "title": "The End of the F***ing World",
+                "description": "Funny and short show."
+            },
+            {
+                "img": "/interests/shows/money-heist.png",
+                "title": "Money Heist",
+                "description": "Bella Ciao"
+            },
+            {
+                "img": "/interests/shows/death-note.png",
+                "title": "Death Note",
+                "description": "My first ever anime and I really enjoyed it."
+            },
+            {
+                "img": "/interests/shows/b99.png",
+                "title": "Brooklyn Nine-Nine",
+                "description": "Absolutely love the halloween heist episodes."
+            },
+            {
+                "img": "/interests/shows/family-guy.png",
+                "title": "Family Guy",
+                "description": "Yes, I watched all of Family Guy."
+            },
+            {
+                "img": "/interests/shows/brba.png",
+                "title": "Breaking Bad",
+                "description": "Changed my life."
+            },
+            {
+                "img": "/interests/shows/bcs.png",
+                "title": "Better Call Saul",
+                "description": "Wish I had a time machine to watch it again."
+            },
+            {
+                "img": "/interests/shows/you.png",
+                "title": "You",
+                "description": "Fun show to watch but I do have many criticisms."
+            },
+            {
+                "img": "/interests/shows/dexter.png",
+                "title": "Dexter",
+                "description": "Such a fun show to watch."
+            },
+            {
+                "img": "/interests/shows/dexter-nb.png",
+                "title": "Dexter: New Blood",
+                "description": "Ending felt really rushed."
+            },
+            {
+                "img": "/interests/shows/dexter-os.png",
+                "title": "Dexter: Original Sin",
+                "description": "So much lore building here."
+            }
+        ],
+        "shows-to-watch": [
+            {
+                "img": "/interests/shows/aot.png",
+                "title": "Attack on Titan"
+            },
+            {
+                "img": "/interests/shows/six-feet-under.png",
+                "title": "Six Feet Under"
+            },
+            {
+                "img": "/interests/shows/mr-robot.png",
+                "title": "Mr. Robot"
+            },
+            {
+                "img": "/interests/shows/succession.png",
+                "title": "Succession"
+            },
+            {
+                "img": "/interests/shows/the-wire.png",
+                "title": "The Wire"
+            },
+            {
+                "img": "/interests/shows/got.png",
+                "title": "Game of Thrones"
+            },
+            {
+                "img": "/interests/shows/mad-men.png",
+                "title": "Mad Men"
+            },
+            {
+                "img": "/interests/shows/hannibal.png",
+                "title": "Hannibal"
+            },
+            {
+                "img": "/interests/shows/bojack.png",
+                "title": "BoJack Horseman"
+            },
+            {
+                "img": "/interests/shows/pluribus.png",
+                "title": "Pluribus"
+            },
+            {
+                "img": "/interests/shows/severance.png",
+                "title": "Severance"
+            }
+        ],
+        "movies": [],
+        "books": [],
+        "games": []
+    }
 }
