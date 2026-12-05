@@ -20,6 +20,9 @@
             { "name": "Shows", "href": "/interests/shows" },
             { "name": "Games", "href": "/interests/games" },
             { "name": "Soccer", "href": "/interests/soccer" }
+        ] },
+        { "name": "Posts", "href": "/posts", "subpages": [
+            { "href": "/posts/1" }
         ] }
     ],
     "skills": [
@@ -349,5 +352,13 @@
                 "title": "Grand Theft Auto: San Andreas"
             }
         ]
-    }
+    },
+    "posts": [
+        {
+            "href": "/posts/1",
+            "title": "How have computers shaped models of mind and intelligence?",
+            "date": "8 May 2026",
+            "content": "This is a paper I wrote for my Computers and Society class."
+        }
+    ]
 }
