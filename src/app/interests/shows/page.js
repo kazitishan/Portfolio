@@ -12,6 +12,7 @@ export const metadata = {
 const sections = [
   { title: "Currently Watching", shows: interests["shows-in-progress"] },
   { title: "Finished", shows: [...interests["shows-finished"]].reverse() },
+  { title: "Partially Watched", shows: interests["shows-partially-watched"] },
   { title: "Watch List", shows: interests["shows-to-watch"] },
 ];
 

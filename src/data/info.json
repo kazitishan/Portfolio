@@ -171,7 +171,7 @@
             {
                 "img": "/interests/shows/sopranos.jpg",
                 "title": "Sopranos",
-                "description": "Will start watching soon."
+                "description": "Watching at the moment."
             }
         ],
         "shows-finished": [
@@ -229,6 +229,32 @@
                 "img": "/interests/shows/dexter-nb.jpg",
                 "title": "Dexter: New Blood",
                 "description": "Ending felt really rushed."
+            }
+        ],
+        "shows-partially-watched": [
+            {
+                "img": "/interests/shows/narcos.jpg",
+                "title": "Narcos"
+            },
+            {
+                "img": "/interests/shows/the-100.jpg",
+                "title": "The 100"
+            },
+            {
+                "img": "/interests/shows/squid-game.jpg",
+                "title": "Squid Game"
+            },
+            {
+                "img": "/interests/shows/obx.jpg",
+                "title": "Outer Banks"
+            },
+            {
+                "img": "/interests/shows/beef.jpg",
+                "title": "Beef"
+            },
+            {
+                "img": "/interests/shows/young-sheldon.jpg",
+                "title": "Young Sheldon"
             }
         ],
         "shows-to-watch": [
