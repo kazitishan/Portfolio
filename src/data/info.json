@@ -22,7 +22,8 @@
             { "name": "Soccer", "href": "/interests/soccer" }
         ] },
         { "name": "Posts", "href": "/posts", "subpages": [
-            { "href": "/posts/1" }
+            { "href": "/posts/1" },
+            { "href": "/posts/2" }
         ] }
     ],
     "skills": [
@@ -379,7 +380,15 @@
             "href": "/posts/1",
             "title": "How have computers shaped models of mind and intelligence?",
             "date": "8 May 2026",
-            "content": "This is a paper I wrote for my Computers and Society class."
+            "content": "This is a paper I wrote for my Computers and Society class.",
+            "grade": "29/30"
+        },
+        {
+            "href": "/posts/2",
+            "title": "Institutional Doubt in John Patrick Shanley's Doubt: A Parable",
+            "date": "12 May 2026",
+            "content": "This is a paper I wrote for my History of American Culture class.",
+            "grade": "390/400"
         }
     ]
 }
