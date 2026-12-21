@@ -260,8 +260,8 @@
         ],
         "shows-to-watch": [
             {
-                "img": "/interests/shows/aot.jpg",
-                "title": "Attack on Titan"
+                "img": "/interests/shows/mad-men.jpg",
+                "title": "Mad Men"
             },
             {
                 "img": "/interests/shows/six-feet-under.jpg",
@@ -276,6 +276,10 @@
                 "title": "Succession"
             },
             {
+                "img": "/interests/shows/the-leftovers.jpg",
+                "title": "The Leftovers"
+            },
+            {
                 "img": "/interests/shows/the-wire.jpg",
                 "title": "The Wire"
             },
@@ -284,8 +288,8 @@
                 "title": "Game of Thrones"
             },
             {
-                "img": "/interests/shows/mad-men.jpg",
-                "title": "Mad Men"
+                "img": "/interests/shows/aot.jpg",
+                "title": "Attack on Titan"
             },
             {
                 "img": "/interests/shows/hannibal.jpg",
