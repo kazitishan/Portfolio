@@ -13,17 +13,17 @@
         "resume": "/resume.pdf"
     },
     "pages": [
-        { "name": "Home", "href": "/" },
-        { "name": "Projects", "href": "/projects" },
-        { "name": "Resume", "href": "/resume" },
-        { "name": "Interests", "href": "/interests", "subpages": [
-            { "name": "Shows", "href": "/interests/shows" },
-            { "name": "Games", "href": "/interests/games" },
-            { "name": "Soccer", "href": "/interests/soccer" }
+        { "name": "Home", "href": "/", "updated": "3 Dec 2026" },
+        { "name": "Projects", "href": "/projects", "updated": "3 Dec 2026" },
+        { "name": "Resume", "href": "/resume", "updated": "3 Dec 2026" },
+        { "name": "Interests", "href": "/interests", "updated": "17 Dec 2026", "subpages": [
+            { "name": "Shows", "href": "/interests/shows", "updated": "21 Dec 2026" },
+            { "name": "Games", "href": "/interests/games", "updated": "3 Dec 2026" },
+            { "name": "Soccer", "href": "/interests/soccer", "updated": "3 Dec 2026" }
         ] },
-        { "name": "Posts", "href": "/posts", "subpages": [
-            { "href": "/posts/1" },
-            { "href": "/posts/2" }
+        { "name": "Posts", "href": "/posts", "updated": "17 Dec 2026", "subpages": [
+            { "href": "/posts/1", "updated": "5 Dec 2026" },
+            { "href": "/posts/2", "updated": "17 Dec 2026" }
         ] }
     ],
     "skills": [
